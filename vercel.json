@@ -1,0 +1,6 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "pnpm --filter @neokit/ui build && pnpm --filter @neokit/docs build",
+  "outputDirectory": "packages/docs/.vitepress/dist",
+  "installCommand": "pnpm install --frozen-lockfile"
+}
