@@ -1,0 +1,37 @@
+/* ===== Space Component Styles ===== */
+
+.nk-space {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--nk-font-family);
+  font-size: var(--nk-font-size-md);
+  color: var(--nk-text-primary);
+
+  /* Sizes */
+  &.nk-space--mini {
+    font-size: var(--nk-font-size-xs);
+  }
+
+  &.nk-space--small {
+    font-size: var(--nk-font-size-sm);
+  }
+
+  &.nk-space--medium {
+    font-size: var(--nk-font-size-md);
+  }
+
+  &.nk-space--large {
+    font-size: var(--nk-font-size-lg);
+  }
+
+  /* States */
+  &.nk-space--disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    pointer-events: none;
+  }
+
+  &.nk-space--loading {
+    cursor: wait;
+  }
+}

@@ -1,0 +1,37 @@
+/* ===== Icon Component Styles ===== */
+
+.nk-icon {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--nk-font-family);
+  font-size: var(--nk-font-size-md);
+  color: var(--nk-text-primary);
+
+  /* Sizes */
+  &.nk-icon--mini {
+    font-size: var(--nk-font-size-xs);
+  }
+
+  &.nk-icon--small {
+    font-size: var(--nk-font-size-sm);
+  }
+
+  &.nk-icon--medium {
+    font-size: var(--nk-font-size-md);
+  }
+
+  &.nk-icon--large {
+    font-size: var(--nk-font-size-lg);
+  }
+
+  /* States */
+  &.nk-icon--disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    pointer-events: none;
+  }
+
+  &.nk-icon--loading {
+    cursor: wait;
+  }
+}

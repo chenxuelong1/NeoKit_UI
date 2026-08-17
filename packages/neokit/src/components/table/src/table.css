@@ -1,0 +1,65 @@
+/* ===== Table Component Styles ===== */
+
+.nk-table__wrapper {
+  position: relative;
+  overflow-x: auto;
+  border-radius: var(--nk-radius-md);
+  font-family: var(--nk-font-family);
+  font-size: var(--nk-font-size-md);
+  color: var(--nk-text-primary);
+
+  &--loading { min-height: 200px; }
+}
+
+.nk-table__loading-overlay {
+  position: absolute; inset: 0;
+  display: flex; align-items: center; justify-content: center;
+  background: rgba(255,255,255,0.6);
+  z-index: 1;
+}
+
+.nk-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+
+  &--bordered {
+    border: 1px solid var(--nk-border-color);
+    .nk-table__cell { border: 1px solid var(--nk-border-color); }
+  }
+}
+
+.nk-table__cell {
+  padding: var(--nk-spacing-sm) var(--nk-spacing-lg);
+  border-bottom: 1px solid var(--nk-border-color);
+  line-height: var(--nk-line-height-normal);
+
+  &--header {
+    font-weight: var(--nk-font-weight-semibold);
+    color: var(--nk-text-secondary);
+    background: var(--nk-bg-container);
+    white-space: nowrap;
+    user-select: none;
+  }
+
+  &--sortable { cursor: pointer; &:hover { color: var(--nk-color-primary); } }
+  &--checkbox { width: 40px; text-align: center; }
+}
+
+.nk-table__sort-icon { font-size: 12px; color: var(--nk-text-tertiary); margin-left: 4px; }
+
+.nk-table__row {
+  transition: background var(--nk-transition-fast);
+  &:hover { background: var(--nk-bg-container); }
+  &--striped { background: var(--nk-gray-50); }
+}
+
+.nk-table__empty {
+  padding: var(--nk-spacing-xxl);
+  text-align: center; color: var(--nk-text-tertiary);
+}
+
+.nk-table__cell-ellipsis {
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  display: block; max-width: 200px;
+}

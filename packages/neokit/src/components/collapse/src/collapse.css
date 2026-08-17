@@ -1,0 +1,37 @@
+/* ===== Collapse Component Styles ===== */
+
+.nk-collapse {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--nk-font-family);
+  font-size: var(--nk-font-size-md);
+  color: var(--nk-text-primary);
+
+  /* Sizes */
+  &.nk-collapse--mini {
+    font-size: var(--nk-font-size-xs);
+  }
+
+  &.nk-collapse--small {
+    font-size: var(--nk-font-size-sm);
+  }
+
+  &.nk-collapse--medium {
+    font-size: var(--nk-font-size-md);
+  }
+
+  &.nk-collapse--large {
+    font-size: var(--nk-font-size-lg);
+  }
+
+  /* States */
+  &.nk-collapse--disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    pointer-events: none;
+  }
+
+  &.nk-collapse--loading {
+    cursor: wait;
+  }
+}

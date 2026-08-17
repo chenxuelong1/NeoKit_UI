@@ -1,0 +1,71 @@
+/* ===== Form Component Styles ===== */
+
+.nk-form {
+  font-family: var(--nk-font-family);
+  font-size: var(--nk-font-size-md);
+  color: var(--nk-text-primary);
+
+  /* Layouts */
+  &--horizontal {
+    .nk-form-item {
+      display: flex;
+      flex-direction: row;
+      margin-bottom: var(--nk-spacing-lg);
+    }
+    .nk-form-item__label {
+      padding-right: var(--nk-spacing-sm);
+      line-height: var(--nk-line-height-normal);
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+    }
+    .nk-form-item__control {
+      flex: 1;
+      min-width: 0;
+    }
+  }
+
+  &--vertical {
+    .nk-form-item {
+      display: flex;
+      flex-direction: column;
+      margin-bottom: var(--nk-spacing-lg);
+    }
+    .nk-form-item__label {
+      margin-bottom: var(--nk-spacing-xs);
+      line-height: var(--nk-line-height-normal);
+    }
+    .nk-form-item__control {
+      width: 100%;
+    }
+  }
+
+  &--inline {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--nk-spacing-md);
+    align-items: flex-start;
+
+    .nk-form-item {
+      display: inline-flex;
+      flex-direction: row;
+      align-items: center;
+    }
+    .nk-form-item__label {
+      margin-right: var(--nk-spacing-xs);
+      white-space: nowrap;
+    }
+  }
+
+  /* Sizes */
+  &--mini  { font-size: var(--nk-font-size-xs); }
+  &--small { font-size: var(--nk-font-size-sm); }
+  &--medium { font-size: var(--nk-font-size-md); }
+  &--large { font-size: var(--nk-font-size-lg); }
+
+  /* States */
+  &--disabled {
+    opacity: 0.6;
+    pointer-events: none;
+  }
+}

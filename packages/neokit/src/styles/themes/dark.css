@@ -1,0 +1,38 @@
+/* ===== NeoKit Dark Theme ===== */
+
+[data-nk-theme='dark'] {
+  /* --- Text --- */
+  --nk-text-primary: rgba(255, 255, 255, 0.85);
+  --nk-text-secondary: rgba(255, 255, 255, 0.65);
+  --nk-text-tertiary: rgba(255, 255, 255, 0.45);
+  --nk-text-disabled: rgba(255, 255, 255, 0.25);
+  --nk-text-inverse: #141414;
+
+  /* --- Background --- */
+  --nk-bg-base: #141414;
+  --nk-bg-container: #1f1f1f;
+  --nk-bg-elevated: #2a2a2a;
+  --nk-bg-mask: rgba(0, 0, 0, 0.65);
+
+  /* --- Border --- */
+  --nk-border-color: #333333;
+  --nk-border-color-hover: var(--nk-color-primary);
+  --nk-border-color-focus: var(--nk-color-primary);
+
+  /* --- Interaction states --- */
+  --nk-bg-container-hover: rgba(255, 255, 255, 0.06);
+  --nk-color-primary-light: rgba(24, 144, 255, 0.16);
+
+  /* --- Semantic background/border tints (dark-adjusted) --- */
+  --nk-color-primary-bg: rgba(24, 144, 255, 0.15);
+  --nk-color-primary-border: rgba(24, 144, 255, 0.45);
+  --nk-color-success-bg: rgba(82, 196, 26, 0.15);
+  --nk-color-warning-bg: rgba(250, 140, 22, 0.15);
+  --nk-color-danger-bg: rgba(245, 34, 45, 0.15);
+
+  /* --- Shadows (adjusted for dark mode) --- */
+  --nk-shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.30);
+  --nk-shadow-md: 0 4px 12px rgba(0, 0, 0, 0.35);
+  --nk-shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.40);
+  --nk-shadow-xl: 0 12px 36px rgba(0, 0, 0, 0.45);
+}

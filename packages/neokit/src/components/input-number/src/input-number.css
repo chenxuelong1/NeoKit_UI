@@ -1,0 +1,37 @@
+/* ===== InputNumber Component Styles ===== */
+
+.nk-input-number {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--nk-font-family);
+  font-size: var(--nk-font-size-md);
+  color: var(--nk-text-primary);
+
+  /* Sizes */
+  &.nk-input-number--mini {
+    font-size: var(--nk-font-size-xs);
+  }
+
+  &.nk-input-number--small {
+    font-size: var(--nk-font-size-sm);
+  }
+
+  &.nk-input-number--medium {
+    font-size: var(--nk-font-size-md);
+  }
+
+  &.nk-input-number--large {
+    font-size: var(--nk-font-size-lg);
+  }
+
+  /* States */
+  &.nk-input-number--disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    pointer-events: none;
+  }
+
+  &.nk-input-number--loading {
+    cursor: wait;
+  }
+}

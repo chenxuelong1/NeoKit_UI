@@ -1,0 +1,37 @@
+/* ===== Avatar Component Styles ===== */
+
+.nk-avatar {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--nk-font-family);
+  font-size: var(--nk-font-size-md);
+  color: var(--nk-text-primary);
+
+  /* Sizes */
+  &.nk-avatar--mini {
+    font-size: var(--nk-font-size-xs);
+  }
+
+  &.nk-avatar--small {
+    font-size: var(--nk-font-size-sm);
+  }
+
+  &.nk-avatar--medium {
+    font-size: var(--nk-font-size-md);
+  }
+
+  &.nk-avatar--large {
+    font-size: var(--nk-font-size-lg);
+  }
+
+  /* States */
+  &.nk-avatar--disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    pointer-events: none;
+  }
+
+  &.nk-avatar--loading {
+    cursor: wait;
+  }
+}

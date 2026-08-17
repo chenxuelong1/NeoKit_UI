@@ -1,0 +1,37 @@
+/* ===== Notification Component Styles ===== */
+
+.nk-notification {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--nk-font-family);
+  font-size: var(--nk-font-size-md);
+  color: var(--nk-text-primary);
+
+  /* Sizes */
+  &.nk-notification--mini {
+    font-size: var(--nk-font-size-xs);
+  }
+
+  &.nk-notification--small {
+    font-size: var(--nk-font-size-sm);
+  }
+
+  &.nk-notification--medium {
+    font-size: var(--nk-font-size-md);
+  }
+
+  &.nk-notification--large {
+    font-size: var(--nk-font-size-lg);
+  }
+
+  /* States */
+  &.nk-notification--disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    pointer-events: none;
+  }
+
+  &.nk-notification--loading {
+    cursor: wait;
+  }
+}

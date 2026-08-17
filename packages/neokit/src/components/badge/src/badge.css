@@ -1,0 +1,37 @@
+/* ===== Badge Component Styles ===== */
+
+.nk-badge {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--nk-font-family);
+  font-size: var(--nk-font-size-md);
+  color: var(--nk-text-primary);
+
+  /* Sizes */
+  &.nk-badge--mini {
+    font-size: var(--nk-font-size-xs);
+  }
+
+  &.nk-badge--small {
+    font-size: var(--nk-font-size-sm);
+  }
+
+  &.nk-badge--medium {
+    font-size: var(--nk-font-size-md);
+  }
+
+  &.nk-badge--large {
+    font-size: var(--nk-font-size-lg);
+  }
+
+  /* States */
+  &.nk-badge--disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    pointer-events: none;
+  }
+
+  &.nk-badge--loading {
+    cursor: wait;
+  }
+}

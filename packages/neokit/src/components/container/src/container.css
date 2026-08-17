@@ -1,0 +1,37 @@
+/* ===== Container Component Styles ===== */
+
+.nk-container {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--nk-font-family);
+  font-size: var(--nk-font-size-md);
+  color: var(--nk-text-primary);
+
+  /* Sizes */
+  &.nk-container--mini {
+    font-size: var(--nk-font-size-xs);
+  }
+
+  &.nk-container--small {
+    font-size: var(--nk-font-size-sm);
+  }
+
+  &.nk-container--medium {
+    font-size: var(--nk-font-size-md);
+  }
+
+  &.nk-container--large {
+    font-size: var(--nk-font-size-lg);
+  }
+
+  /* States */
+  &.nk-container--disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    pointer-events: none;
+  }
+
+  &.nk-container--loading {
+    cursor: wait;
+  }
+}

@@ -1,0 +1,27 @@
+node_modules/
+dist/
+.temp/
+.cache/
+*.local
+
+# IDE
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test
+coverage/
+test-results/
+playwright-report/
+
+# Build artifacts
+*.tsbuildinfo
+
+# Environment
+.env
+.env.*

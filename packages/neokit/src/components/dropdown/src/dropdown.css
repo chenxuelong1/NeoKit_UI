@@ -1,0 +1,37 @@
+/* ===== Dropdown Component Styles ===== */
+
+.nk-dropdown {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--nk-font-family);
+  font-size: var(--nk-font-size-md);
+  color: var(--nk-text-primary);
+
+  /* Sizes */
+  &.nk-dropdown--mini {
+    font-size: var(--nk-font-size-xs);
+  }
+
+  &.nk-dropdown--small {
+    font-size: var(--nk-font-size-sm);
+  }
+
+  &.nk-dropdown--medium {
+    font-size: var(--nk-font-size-md);
+  }
+
+  &.nk-dropdown--large {
+    font-size: var(--nk-font-size-lg);
+  }
+
+  /* States */
+  &.nk-dropdown--disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    pointer-events: none;
+  }
+
+  &.nk-dropdown--loading {
+    cursor: wait;
+  }
+}

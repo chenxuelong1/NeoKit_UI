@@ -1,0 +1,26 @@
+/* ===== NeoKit Light Theme ===== */
+
+:root,
+[data-nk-theme='light'] {
+  /* --- Text --- */
+  --nk-text-primary: var(--nk-gray-900);
+  --nk-text-secondary: var(--nk-gray-600);
+  --nk-text-tertiary: var(--nk-gray-400);
+  --nk-text-disabled: var(--nk-gray-300);
+  --nk-text-inverse: #ffffff;
+
+  /* --- Background --- */
+  --nk-bg-base: #ffffff;
+  --nk-bg-container: var(--nk-gray-50);
+  --nk-bg-elevated: #ffffff;
+  --nk-bg-mask: rgba(0, 0, 0, 0.45);
+
+  /* --- Border --- */
+  --nk-border-color: var(--nk-gray-200);
+  --nk-border-color-hover: var(--nk-color-primary);
+  --nk-border-color-focus: var(--nk-color-primary);
+
+  /* --- Interaction states --- */
+  --nk-bg-container-hover: var(--nk-gray-100);
+  --nk-color-primary-light: var(--nk-blue-50);
+}

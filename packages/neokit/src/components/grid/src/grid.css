@@ -1,0 +1,37 @@
+/* ===== Grid Component Styles ===== */
+
+.nk-grid {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--nk-font-family);
+  font-size: var(--nk-font-size-md);
+  color: var(--nk-text-primary);
+
+  /* Sizes */
+  &.nk-grid--mini {
+    font-size: var(--nk-font-size-xs);
+  }
+
+  &.nk-grid--small {
+    font-size: var(--nk-font-size-sm);
+  }
+
+  &.nk-grid--medium {
+    font-size: var(--nk-font-size-md);
+  }
+
+  &.nk-grid--large {
+    font-size: var(--nk-font-size-lg);
+  }
+
+  /* States */
+  &.nk-grid--disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    pointer-events: none;
+  }
+
+  &.nk-grid--loading {
+    cursor: wait;
+  }
+}

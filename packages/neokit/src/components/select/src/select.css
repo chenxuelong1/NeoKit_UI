@@ -1,0 +1,179 @@
+/* ===== Select Component Styles ===== */
+
+.nk-select {
+  position: relative;
+  display: inline-block;
+  width: 200px;
+  font-family: var(--nk-font-family);
+  font-size: var(--nk-font-size-md);
+
+  &.nk-select--disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}
+
+.nk-select__trigger {
+  display: flex;
+  align-items: center;
+  min-height: var(--nk-height-medium);
+  padding: 0 var(--nk-spacing-lg);
+  border: 1px solid var(--nk-border-color);
+  border-radius: var(--nk-radius-md);
+  background: var(--nk-bg-base);
+  cursor: pointer;
+  transition: border-color var(--nk-transition-fast);
+  gap: var(--nk-spacing-xs);
+  flex-wrap: wrap;
+
+  &:hover { border-color: var(--nk-border-color-hover); }
+
+  &--open {
+    border-color: var(--nk-color-primary);
+    box-shadow: 0 0 0 2px var(--nk-color-primary-bg);
+  }
+}
+
+.nk-select__placeholder {
+  color: var(--nk-text-tertiary);
+  flex: 1;
+}
+
+.nk-select__value {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--nk-text-primary);
+}
+
+.nk-select__tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 0 6px;
+  height: 22px;
+  margin-left: 4px;
+  font-size: var(--nk-font-size-sm);
+  background: var(--nk-color-primary-bg);
+  color: var(--nk-color-primary);
+  border-radius: var(--nk-radius-sm);
+}
+
+.nk-select__tag-close {
+  cursor: pointer; font-size: 12px; line-height: 1;
+  &:hover { color: var(--nk-color-primary-active); }
+}
+
+.nk-select__tag-more {
+  font-size: var(--nk-font-size-sm);
+  color: var(--nk-text-secondary);
+}
+
+.nk-select__filter-input {
+  flex: 1;
+  min-width: 40px;
+  border: none; outline: none;
+  background: transparent;
+  font-size: inherit; font-family: inherit;
+  color: var(--nk-text-primary);
+}
+
+.nk-select__arrow {
+  flex-shrink: 0;
+  font-size: 10px;
+  color: var(--nk-text-tertiary);
+  transition: transform var(--nk-transition-fast);
+  &--open { transform: rotate(180deg); }
+}
+
+.nk-select__clear {
+  flex-shrink: 0;
+  cursor: pointer;
+  font-size: 14px;
+  line-height: 1;
+  color: var(--nk-text-tertiary);
+  &:hover { color: var(--nk-text-secondary); }
+}
+
+/* Dropdown */
+.nk-select__dropdown {
+  position: fixed;
+  max-height: 240px;
+  overflow-y: auto;
+  background: var(--nk-bg-elevated);
+  border: 1px solid var(--nk-border-color);
+  border-radius: var(--nk-radius-md);
+  box-shadow: var(--nk-shadow-lg);
+  z-index: var(--nk-z-dropdown);
+}
+
+.nk-select__options {
+  padding: var(--nk-spacing-xs) 0;
+}
+
+.nk-select__option {
+  position: relative;
+  padding: var(--nk-spacing-sm) calc(var(--nk-spacing-lg) + 18px) var(--nk-spacing-sm) var(--nk-spacing-lg);
+  color: var(--nk-text-primary);
+  cursor: pointer;
+  transition: background var(--nk-transition-fast), color var(--nk-transition-fast);
+  user-select: none;
+
+  &:hover,
+  &--hover {
+    background: var(--nk-bg-container);
+  }
+
+  &--selected {
+    color: var(--nk-color-primary);
+    background: var(--nk-color-primary-bg);
+    font-weight: var(--nk-font-weight-medium);
+  }
+
+  &--disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+    pointer-events: none;
+  }
+}
+
+.nk-select__option--selected::after {
+  content: '✓';
+  position: absolute;
+  right: var(--nk-spacing-lg);
+  top: 50%;
+  transform: translateY(-50%);
+  font-weight: var(--nk-font-weight-semibold);
+  color: var(--nk-color-primary);
+}
+
+.nk-select__loading,
+.nk-select__empty {
+  padding: var(--nk-spacing-xl);
+  text-align: center;
+  color: var(--nk-text-tertiary);
+  font-size: var(--nk-font-size-sm);
+}
+
+/* Transitions */
+.nk-select-dropdown-enter-active,
+.nk-select-dropdown-leave-active {
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+.nk-select-dropdown-enter-from,
+.nk-select-dropdown-leave-to {
+  opacity: 0;
+  transform: translateY(-8px);
+}
+
+/* Spinner reuse */
+.nk-select__loading .nk-button__spinner {
+  display: inline-block;
+  width: 16px; height: 16px;
+  border: 2px solid var(--nk-border-color);
+  border-top-color: var(--nk-color-primary);
+  border-radius: 50%;
+  animation: nk-spin 0.6s linear infinite;
+}
+@keyframes nk-spin { to { transform: rotate(360deg); } }

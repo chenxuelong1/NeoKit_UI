@@ -1,0 +1,84 @@
+/* ===== NeoKit Design Tokens: Colors ===== */
+
+:root {
+  /* --- Blue (Primary) --- */
+  --nk-blue-50: #e6f7ff;
+  --nk-blue-100: #bae7ff;
+  --nk-blue-200: #91d5ff;
+  --nk-blue-300: #69c0ff;
+  --nk-blue-400: #40a9ff;
+  --nk-blue-500: #1890ff;
+  --nk-blue-600: #096dd9;
+  --nk-blue-700: #0050b3;
+  --nk-blue-800: #003a8c;
+  --nk-blue-900: #002766;
+
+  /* --- Green (Success) --- */
+  --nk-green-50: #f6ffed;
+  --nk-green-100: #d9f7be;
+  --nk-green-200: #b7eb8f;
+  --nk-green-300: #95de64;
+  --nk-green-400: #73d13d;
+  --nk-green-500: #52c41a;
+  --nk-green-600: #389e0d;
+  --nk-green-700: #237804;
+  --nk-green-800: #135200;
+  --nk-green-900: #092b00;
+
+  /* --- Red (Danger) --- */
+  --nk-red-50: #fff1f0;
+  --nk-red-100: #ffccc7;
+  --nk-red-200: #ffa39e;
+  --nk-red-300: #ff7875;
+  --nk-red-400: #ff4d4f;
+  --nk-red-500: #f5222d;
+  --nk-red-600: #cf1322;
+  --nk-red-700: #a8071a;
+  --nk-red-800: #820014;
+  --nk-red-900: #5c0011;
+
+  /* --- Orange (Warning) --- */
+  --nk-orange-50: #fff7e6;
+  --nk-orange-100: #ffe7ba;
+  --nk-orange-200: #ffd591;
+  --nk-orange-300: #ffc069;
+  --nk-orange-400: #ffa940;
+  --nk-orange-500: #fa8c16;
+  --nk-orange-600: #d46b08;
+  --nk-orange-700: #ad4e00;
+  --nk-orange-800: #873800;
+  --nk-orange-900: #612500;
+
+  /* --- Neutral (Gray) --- */
+  --nk-gray-50: #fafafa;
+  --nk-gray-100: #f5f5f5;
+  --nk-gray-200: #e5e5e5;
+  --nk-gray-300: #d4d4d4;
+  --nk-gray-400: #a3a3a3;
+  --nk-gray-500: #737373;
+  --nk-gray-600: #525252;
+  --nk-gray-700: #404040;
+  --nk-gray-800: #262626;
+  --nk-gray-900: #171717;
+
+  /* --- Semantic Colors --- */
+  --nk-color-primary: var(--nk-blue-500);
+  --nk-color-primary-hover: var(--nk-blue-400);
+  --nk-color-primary-active: var(--nk-blue-600);
+  --nk-color-primary-bg: var(--nk-blue-50);
+  --nk-color-primary-border: var(--nk-blue-200);
+
+  --nk-color-success: var(--nk-green-500);
+  --nk-color-success-hover: var(--nk-green-400);
+  --nk-color-success-bg: var(--nk-green-50);
+
+  --nk-color-warning: var(--nk-orange-500);
+  --nk-color-warning-hover: var(--nk-orange-400);
+  --nk-color-warning-bg: var(--nk-orange-50);
+
+  --nk-color-danger: var(--nk-red-500);
+  --nk-color-danger-hover: var(--nk-red-400);
+  --nk-color-danger-bg: var(--nk-red-50);
+
+  --nk-color-info: var(--nk-blue-400);
+}

@@ -1,0 +1,247 @@
+/* ===== Input Component Styles ===== */
+
+.nk-input {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  width: 200px;
+  font-family: var(--nk-font-family);
+  font-size: var(--nk-font-size-md);
+  border: 1px solid var(--nk-border-color);
+  border-radius: var(--nk-radius-md);
+  background: var(--nk-bg-base);
+  transition:
+    border-color var(--nk-transition-fast),
+    box-shadow var(--nk-transition-fast);
+
+  &:hover:not(.nk-input--disabled) {
+    border-color: var(--nk-border-color-hover);
+  }
+
+  &:focus-within {
+    border-color: var(--nk-color-primary);
+    box-shadow: 0 0 0 2px var(--nk-color-primary-bg);
+  }
+
+  /* --- Status --- */
+  &.nk-input--success {
+    border-color: var(--nk-color-success);
+    &:focus-within {
+      box-shadow: 0 0 0 2px var(--nk-color-success-bg);
+    }
+  }
+
+  &.nk-input--warning {
+    border-color: var(--nk-color-warning);
+    &:focus-within {
+      box-shadow: 0 0 0 2px var(--nk-color-warning-bg);
+    }
+  }
+
+  &.nk-input--error {
+    border-color: var(--nk-color-danger);
+    &:focus-within {
+      box-shadow: 0 0 0 2px var(--nk-color-danger-bg);
+    }
+  }
+
+  /* --- Disabled --- */
+  &.nk-input--disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    background: var(--nk-bg-container);
+
+    .nk-input__inner {
+      cursor: not-allowed;
+    }
+  }
+
+  /* --- Readonly --- */
+  &.nk-input--readonly {
+    background: var(--nk-bg-container);
+  }
+
+  /* --- Sizes --- */
+  &.nk-input--mini {
+    font-size: var(--nk-font-size-xs);
+    height: var(--nk-height-mini);
+
+    .nk-input__inner { padding: 0 var(--nk-spacing-sm); }
+  }
+
+  &.nk-input--small {
+    font-size: var(--nk-font-size-sm);
+    height: var(--nk-height-small);
+
+    .nk-input__inner { padding: 0 var(--nk-spacing-md); }
+  }
+
+  &.nk-input--medium {
+    font-size: var(--nk-font-size-md);
+    height: var(--nk-height-medium);
+
+    .nk-input__inner { padding: 0 var(--nk-spacing-lg); }
+  }
+
+  &.nk-input--large {
+    font-size: var(--nk-font-size-lg);
+    height: var(--nk-height-large);
+
+    .nk-input__inner { padding: 0 var(--nk-spacing-xl); }
+  }
+
+  /* --- Textarea --- */
+  &.nk-input--textarea {
+    width: 100%;
+    height: auto;
+    align-items: flex-start;
+
+    .nk-input__inner {
+      resize: vertical;
+      min-height: 80px;
+    }
+  }
+}
+
+/* --- Inner input element --- */
+.nk-input__inner {
+  flex: 1;
+  width: 100%;
+  height: 100%;
+  padding: 0 var(--nk-spacing-lg);
+  font-family: inherit;
+  font-size: inherit;
+  color: var(--nk-text-primary);
+  background: transparent;
+  border: none;
+  outline: none;
+  line-height: var(--nk-line-height-tight);
+
+  &::placeholder {
+    color: var(--nk-text-tertiary);
+  }
+
+  /* Adjust padding for prefix/suffix */
+  &.nk-input__inner--has-prefix {
+    padding-left: var(--nk-spacing-xs);
+  }
+
+  &.nk-input__inner--has-suffix {
+    padding-right: var(--nk-spacing-xs);
+  }
+
+  &.nk-input__inner--textarea {
+    padding-top: var(--nk-spacing-sm);
+    padding-bottom: var(--nk-spacing-sm);
+    line-height: var(--nk-line-height-normal);
+  }
+
+  /* Hide number arrows */
+  &[type='number'] {
+    &::-webkit-inner-spin-button,
+    &::-webkit-outer-spin-button {
+      -webkit-appearance: none;
+      margin: 0;
+    }
+    -moz-appearance: textfield;
+  }
+}
+
+/* --- Affixes --- */
+.nk-input__prefix-text,
+.nk-input__suffix-text {
+  flex-shrink: 0;
+  padding: 0 var(--nk-spacing-sm);
+  color: var(--nk-text-secondary);
+  font-size: inherit;
+  white-space: nowrap;
+  user-select: none;
+}
+
+.nk-input__prefix-icon,
+.nk-input__suffix-icon {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  padding: 0 var(--nk-spacing-sm);
+  color: var(--nk-text-tertiary);
+}
+
+.nk-input__prefix,
+.nk-input__suffix {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  padding: 0 var(--nk-spacing-sm);
+}
+
+/* --- Clear button --- */
+.nk-input__clear {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  margin-right: var(--nk-spacing-xs);
+  border-radius: var(--nk-radius-round);
+  cursor: pointer;
+  color: var(--nk-text-tertiary);
+  transition: color var(--nk-transition-fast), background var(--nk-transition-fast);
+
+  &:hover {
+    color: var(--nk-text-secondary);
+    background: var(--nk-bg-container);
+  }
+}
+
+.nk-input__clear-icon {
+  font-size: 16px;
+  line-height: 1;
+  font-weight: bold;
+}
+
+/* --- Password toggle --- */
+.nk-input__password-toggle {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  margin-right: var(--nk-spacing-xs);
+  border-radius: var(--nk-radius-round);
+  cursor: pointer;
+  transition: background var(--nk-transition-fast);
+
+  &:hover {
+    background: var(--nk-bg-container);
+  }
+}
+
+.nk-input__eye-icon {
+  font-size: 14px;
+  line-height: 1;
+}
+
+/* --- Word limit --- */
+.nk-input__word-limit {
+  flex-shrink: 0;
+  padding: 0 var(--nk-spacing-sm);
+  font-size: var(--nk-font-size-sm);
+  color: var(--nk-text-tertiary);
+  white-space: nowrap;
+}
+
+/* --- Message --- */
+.nk-input__message {
+  margin-top: var(--nk-spacing-xs);
+  font-size: var(--nk-font-size-sm);
+  line-height: var(--nk-line-height-tight);
+  min-height: 20px;
+
+  &--info    { color: var(--nk-text-secondary); }
+  &--success { color: var(--nk-color-success); }
+  &--warning { color: var(--nk-color-warning); }
+  &--error   { color: var(--nk-color-danger); }
+}

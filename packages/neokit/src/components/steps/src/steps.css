@@ -1,0 +1,37 @@
+/* ===== Steps Component Styles ===== */
+
+.nk-steps {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--nk-font-family);
+  font-size: var(--nk-font-size-md);
+  color: var(--nk-text-primary);
+
+  /* Sizes */
+  &.nk-steps--mini {
+    font-size: var(--nk-font-size-xs);
+  }
+
+  &.nk-steps--small {
+    font-size: var(--nk-font-size-sm);
+  }
+
+  &.nk-steps--medium {
+    font-size: var(--nk-font-size-md);
+  }
+
+  &.nk-steps--large {
+    font-size: var(--nk-font-size-lg);
+  }
+
+  /* States */
+  &.nk-steps--disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    pointer-events: none;
+  }
+
+  &.nk-steps--loading {
+    cursor: wait;
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "name": "neokit-ui-monorepo",
+  "version": "0.0.0",
+  "private": true,
+  "description": "NeoKit UI - A modern Vue 3 component library",
+  "scripts": {
+    "dev": "pnpm -r --filter @neokit/playground dev",
+    "build": "pnpm -r --filter @neokit/ui build",
+    "build:docs": "pnpm -r --filter @neokit/docs build",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:ui": "vitest --ui",
+    "test:coverage": "vitest run --coverage",
+    "lint": "eslint . --fix",
+    "format": "prettier --write \"**/*.{vue,ts,tsx,js,json,md,css}\"",
+    "type-check": "pnpm --filter @neokit/ui exec vue-tsc --noEmit && pnpm --filter @neokit/unplugin-neokit exec tsc --noEmit",
+    "changeset": "changeset",
+    "version-packages": "changeset version",
+    "release": "pnpm build && changeset publish",
+    "prepare": "simple-git-hooks",
+    "gen": "node scripts/gen-component.js"
+  },
+  "devDependencies": {
+    "@changesets/cli": "^2.27.0",
+    "@commitlint/cli": "^19.0.0",
+    "@commitlint/config-conventional": "^19.0.0",
+    "@vitest/coverage-v8": "^2.0.0",
+    "commitlint": "^19.0.0",
+    "eslint": "^9.0.0",
+    "eslint-config-prettier": "^9.0.0",
+    "eslint-plugin-vue": "^9.28.0",
+    "typescript-eslint": "^8.0.0",
+    "lint-staged": "^15.0.0",
+    "prettier": "^3.3.0",
+    "simple-git-hooks": "^2.11.0",
+    "typescript": "^5.5.0",
+    "vitest": "^2.0.0"
+  },
+  "engines": {
+    "node": ">=18.18.0",
+    "pnpm": ">=8"
+  },
+  "pnpm": {
+    "overrides": {
+      "vite": "5.0.12"
+    }
+  },
+  "packageManager": "pnpm@8.15.9",
+  "simple-git-hooks": {
+    "pre-commit": "pnpm lint-staged",
+    "commit-msg": "pnpm commitlint --edit $1"
+  },
+  "lint-staged": {
+    "*.{vue,ts,tsx}": ["eslint --fix", "prettier --write"],
+    "*.{json,md,css}": ["prettier --write"]
+  }
+}

@@ -1,0 +1,68 @@
+/* ===== NeoKit Design Tokens: Base ===== */
+
+:root {
+  /* --- Typography --- */
+  --nk-font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+    'Helvetica Neue', Arial, 'Noto Sans', sans-serif;
+  --nk-font-family-mono: 'SF Mono', 'Fira Code', 'Fira Mono', 'Roboto Mono',
+    monospace;
+
+  --nk-font-size-xs: 10px;
+  --nk-font-size-sm: 12px;
+  --nk-font-size-md: 14px;
+  --nk-font-size-lg: 16px;
+  --nk-font-size-xl: 20px;
+  --nk-font-size-xxl: 24px;
+  --nk-font-size-title: 30px;
+
+  --nk-font-weight-normal: 400;
+  --nk-font-weight-medium: 500;
+  --nk-font-weight-semibold: 600;
+  --nk-font-weight-bold: 700;
+
+  --nk-line-height-tight: 1.25;
+  --nk-line-height-normal: 1.5;
+  --nk-line-height-relaxed: 1.75;
+
+  /* --- Spacing --- */
+  --nk-spacing-xs: 4px;
+  --nk-spacing-sm: 8px;
+  --nk-spacing-md: 12px;
+  --nk-spacing-lg: 16px;
+  --nk-spacing-xl: 24px;
+  --nk-spacing-xxl: 32px;
+
+  /* --- Border Radius --- */
+  --nk-radius-sm: 4px;
+  --nk-radius-md: 8px;
+  --nk-radius-lg: 12px;
+  --nk-radius-xl: 16px;
+  --nk-radius-round: 999px;
+
+  /* --- Shadows --- */
+  --nk-shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.06);
+  --nk-shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --nk-shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.10);
+  --nk-shadow-xl: 0 12px 36px rgba(0, 0, 0, 0.12);
+
+  /* --- Transitions --- */
+  --nk-transition-fast: 0.15s ease;
+  --nk-transition-normal: 0.25s ease;
+  --nk-transition-slow: 0.35s ease;
+
+  /* --- Z-Index Scale --- */
+  --nk-z-dropdown: 1000;
+  --nk-z-sticky: 1020;
+  --nk-z-fixed: 1030;
+  --nk-z-modal-backdrop: 1040;
+  --nk-z-modal: 1050;
+  --nk-z-popover: 1060;
+  --nk-z-tooltip: 1070;
+  --nk-z-notification: 1080;
+
+  /* --- Component Heights (per size) --- */
+  --nk-height-mini: 24px;
+  --nk-height-small: 32px;
+  --nk-height-medium: 40px;
+  --nk-height-large: 48px;
+}

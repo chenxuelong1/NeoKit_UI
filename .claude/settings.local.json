@@ -1,0 +1,42 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm install *)",
+      "Bash(nvm list *)",
+      "Bash(node scripts/gen-component.js Icon basic)",
+      "Bash(node scripts/gen-component.js Typography basic)",
+      "Bash(node scripts/gen-component.js Link basic)",
+      "Bash(node scripts/gen-component.js Input form)",
+      "Bash(node scripts/gen-component.js InputNumber form)",
+      "Bash(node scripts/gen-component.js Grid layout)",
+      "Bash(node scripts/gen-component.js Layout layout)",
+      "Bash(node scripts/gen-component.js Space layout)",
+      "Bash(node scripts/gen-component.js Divider layout)",
+      "Bash(node scripts/gen-component.js Container layout)",
+      "Bash(node scripts/gen-component.js Table data-display)",
+      "Bash(node scripts/gen-component.js Tag data-display)",
+      "Bash(node scripts/gen-component.js Card data-display)",
+      "Bash(node scripts/gen-component.js Avatar data-display)",
+      "Bash(node scripts/gen-component.js Badge data-display)",
+      "Bash(node scripts/gen-component.js Modal feedback)",
+      "Bash(node scripts/gen-component.js Drawer feedback)",
+      "Bash(node scripts/gen-component.js Message feedback)",
+      "Bash(node scripts/gen-component.js Notification feedback)",
+      "Bash(node scripts/gen-component.js Popover feedback)",
+      "Bash(pnpm --filter @neokit/ui build)",
+      "Bash(pnpm --filter @neokit/playground dev)",
+      "WebFetch(domain:127.0.0.1)",
+      "Bash(pnpm --filter @neokit/ui test)",
+      "Bash(pnpm --filter @neokit/ui vitest run src/components/input/src/input.test.ts)",
+      "Bash(npx vitest *)",
+      "Bash(pnpm test *)",
+      "Bash(node -e \"const p=require\\('./node_modules/vitepress/package.json'\\); console.log\\(p.version\\)\")",
+      "Bash(npx vite *)",
+      "Bash(find packages/unplugin-neokit/node_modules/unplugin -maxdepth 2 -name *.d.ts)",
+      "Bash(npx vue-tsc *)",
+      "Bash(echo \"exit: $?\")",
+      "Bash(pnpm --filter @neokit/ui exec vue-tsc --noEmit)",
+      "Bash(pnpm --filter @neokit/docs build)"
+    ]
+  }
+}

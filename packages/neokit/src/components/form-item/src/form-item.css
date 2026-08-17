@@ -1,0 +1,62 @@
+/* ===== FormItem Component Styles ===== */
+
+.nk-form-item {
+  font-family: var(--nk-font-family);
+
+  /* Sizes */
+  &--mini  { font-size: var(--nk-font-size-xs); }
+  &--small { font-size: var(--nk-font-size-sm); }
+  &--medium { font-size: var(--nk-font-size-md); }
+  &--large { font-size: var(--nk-font-size-lg); }
+
+  &--disabled {
+    opacity: 0.5;
+    pointer-events: none;
+  }
+}
+
+.nk-form-item__label {
+  color: var(--nk-text-primary);
+  font-weight: var(--nk-font-weight-medium);
+  user-select: none;
+
+  &--left  { text-align: left; justify-content: flex-start; }
+  &--right { text-align: right; justify-content: flex-end; }
+  &--top   { text-align: left; justify-content: flex-start; }
+}
+
+.nk-form-item__required {
+  color: var(--nk-color-danger, #e74c3c);
+  margin-right: 2px;
+  font-weight: var(--nk-font-weight-bold);
+}
+
+.nk-form-item__control {
+  position: relative;
+}
+
+.nk-form-item__content {
+  display: flex;
+  align-items: center;
+
+  &--error {
+    .nk-input,
+    .nk-select,
+    .nk-input-number {
+      border-color: var(--nk-color-danger, #e74c3c);
+
+      &:focus,
+      &:focus-within {
+        box-shadow: 0 0 0 2px rgba(231, 76, 60, 0.15);
+      }
+    }
+  }
+}
+
+.nk-form-item__error {
+  color: var(--nk-color-danger, #e74c3c);
+  font-size: var(--nk-font-size-xs);
+  line-height: 1.5;
+  margin-top: 4px;
+  min-height: 0;
+}

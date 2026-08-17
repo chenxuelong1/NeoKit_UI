@@ -1,0 +1,19 @@
+{
+  "name": "@neokit/docs",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vitepress dev .",
+    "build": "vitepress build .",
+    "preview": "vitepress preview ."
+  },
+  "dependencies": {
+    "@neokit/ui": "workspace:*",
+    "vue": "^3.3.0"
+  },
+  "devDependencies": {
+    "vitepress": "1.0.2",
+    "typescript": "^5.5.0"
+  }
+}

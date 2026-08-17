@@ -1,0 +1,318 @@
+/* ===== Button Component Styles ===== */
+
+.nk-button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--nk-spacing-xs);
+  padding: 0 var(--nk-spacing-lg);
+  height: var(--nk-height-medium);
+  font-family: var(--nk-font-family);
+  font-size: var(--nk-font-size-md);
+  font-weight: var(--nk-font-weight-medium);
+  line-height: var(--nk-line-height-tight);
+  color: var(--nk-text-primary);
+  background: var(--nk-bg-base);
+  border: 1px solid var(--nk-border-color);
+  border-radius: var(--nk-radius-md);
+  cursor: pointer;
+  user-select: none;
+  white-space: nowrap;
+  outline: none;
+  text-decoration: none;
+  overflow: hidden;
+  vertical-align: middle;
+  transition:
+    background var(--nk-transition-fast),
+    border-color var(--nk-transition-fast),
+    color var(--nk-transition-fast),
+    box-shadow var(--nk-transition-fast);
+
+  &:hover:not(:disabled):not(.nk-button--disabled) {
+    color: var(--nk-color-primary);
+    border-color: var(--nk-color-primary);
+  }
+
+  &:focus-visible {
+    box-shadow: 0 0 0 2px var(--nk-color-primary-bg);
+  }
+
+  &:active:not(:disabled) {
+    transform: scale(0.98);
+  }
+
+  /* --- Sizes --- */
+  &.nk-button--mini {
+    height: var(--nk-height-mini);
+    padding: 0 var(--nk-spacing-sm);
+    font-size: var(--nk-font-size-xs);
+  }
+
+  &.nk-button--small {
+    height: var(--nk-height-small);
+    padding: 0 var(--nk-spacing-md);
+    font-size: var(--nk-font-size-sm);
+  }
+
+  &.nk-button--medium {
+    height: var(--nk-height-medium);
+    padding: 0 var(--nk-spacing-lg);
+    font-size: var(--nk-font-size-md);
+  }
+
+  &.nk-button--large {
+    height: var(--nk-height-large);
+    padding: 0 var(--nk-spacing-xl);
+    font-size: var(--nk-font-size-lg);
+  }
+
+  /* --- Variants --- */
+  &.nk-button--primary {
+    color: #fff;
+    background: var(--nk-color-primary);
+    border-color: var(--nk-color-primary);
+
+    &:hover:not(:disabled) {
+      color: #fff;
+      background: var(--nk-color-primary-hover);
+      border-color: var(--nk-color-primary-hover);
+    }
+
+    &:active:not(:disabled) {
+      background: var(--nk-color-primary-active);
+      border-color: var(--nk-color-primary-active);
+    }
+  }
+
+  &.nk-button--secondary {
+    color: var(--nk-text-primary);
+    background: var(--nk-bg-base);
+    border-color: var(--nk-border-color);
+
+    &:hover:not(:disabled) {
+      color: var(--nk-color-primary);
+      border-color: var(--nk-color-primary);
+    }
+  }
+
+  &.nk-button--text {
+    color: var(--nk-text-primary);
+    background: transparent;
+    border-color: transparent;
+
+    &:hover:not(:disabled) {
+      color: var(--nk-color-primary);
+      background: var(--nk-color-primary-bg);
+    }
+  }
+
+  &.nk-button--link {
+    color: var(--nk-color-primary);
+    background: transparent;
+    border-color: transparent;
+
+    &:hover:not(:disabled) {
+      color: var(--nk-color-primary-hover);
+    }
+  }
+
+  &.nk-button--dashed {
+    color: var(--nk-text-primary);
+    background: var(--nk-bg-base);
+    border-style: dashed;
+
+    &:hover:not(:disabled) {
+      color: var(--nk-color-primary);
+      border-color: var(--nk-color-primary);
+    }
+  }
+
+  /* --- Modifiers --- */
+  &.nk-button--round {
+    border-radius: var(--nk-radius-round);
+  }
+
+  &.nk-button--circle {
+    width: var(--nk-height-medium);
+    padding: 0;
+    border-radius: var(--nk-radius-round);
+
+    &.nk-button--mini { width: var(--nk-height-mini); }
+    &.nk-button--small { width: var(--nk-height-small); }
+    &.nk-button--large { width: var(--nk-height-large); }
+  }
+
+  &.nk-button--block {
+    width: 100%;
+  }
+
+  &.nk-button--ghost {
+    background: transparent;
+
+    &.nk-button--primary {
+      color: var(--nk-color-primary);
+      border-color: var(--nk-color-primary);
+
+      &:hover:not(:disabled) {
+        color: #fff;
+        background: var(--nk-color-primary);
+      }
+    }
+  }
+
+  &.nk-button--danger {
+    &.nk-button--primary {
+      color: #fff;
+      background: var(--nk-color-danger);
+      border-color: var(--nk-color-danger);
+
+      &:hover:not(:disabled) {
+        background: var(--nk-color-danger-hover);
+        border-color: var(--nk-color-danger-hover);
+      }
+    }
+
+    &:not(.nk-button--primary) {
+      color: var(--nk-color-danger);
+      border-color: var(--nk-color-danger);
+
+      &:hover:not(:disabled) {
+        color: #fff;
+        background: var(--nk-color-danger);
+      }
+    }
+  }
+
+  /* --- States --- */
+  &.nk-button--loading,
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    pointer-events: none;
+  }
+
+  &.nk-button--icon-only {
+    padding: 0;
+    width: var(--nk-height-medium);
+
+    &.nk-button--mini { width: var(--nk-height-mini); }
+    &.nk-button--small { width: var(--nk-height-small); }
+    &.nk-button--large { width: var(--nk-height-large); }
+  }
+}
+
+/* --- Spinner --- */
+.nk-button__loading {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--nk-spacing-xs);
+}
+
+.nk-button__spinner {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  border: 2px solid currentColor;
+  border-top-color: transparent;
+  border-radius: var(--nk-radius-round);
+  animation: nk-spin 0.6s linear infinite;
+}
+
+@keyframes nk-spin {
+  to { transform: rotate(360deg); }
+}
+
+/* --- Ripple --- */
+.nk-button__ripple {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+  transform: scale(0);
+  animation: nk-ripple 0.6s ease-out;
+  pointer-events: none;
+}
+
+.nk-button--secondary .nk-button__ripple,
+.nk-button--text .nk-button__ripple,
+.nk-button--link .nk-button__ripple,
+.nk-button--dashed .nk-button__ripple {
+  background: rgba(0, 0, 0, 0.08);
+}
+
+@keyframes nk-ripple {
+  to {
+    transform: scale(4);
+    opacity: 0;
+  }
+}
+
+/* --- Link (<a> tag) --- */
+.nk-button--link-type {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+
+  &:hover { text-decoration: underline; }
+}
+
+/* --- Reduced motion --- */
+@media (prefers-reduced-motion: reduce) {
+  .nk-button {
+    transition: none;
+  }
+
+  .nk-button__ripple {
+    animation: none;
+  }
+
+  .nk-button__spinner {
+    animation: none;
+    opacity: 0.5;
+  }
+}
+
+/* --- Button Group --- */
+.nk-button-group {
+  display: inline-flex;
+
+  .nk-button {
+    border-radius: 0;
+
+    &:first-child {
+      border-radius: var(--nk-radius-md) 0 0 var(--nk-radius-md);
+    }
+
+    &:last-child {
+      border-radius: 0 var(--nk-radius-md) var(--nk-radius-md) 0;
+    }
+
+    &:not(:first-child) {
+      margin-left: -1px;
+    }
+
+    &:hover:not(:disabled) {
+      position: relative;
+      z-index: 1;
+    }
+  }
+
+  &.nk-button-group--vertical {
+    flex-direction: column;
+
+    .nk-button {
+      &:first-child {
+        border-radius: var(--nk-radius-md) var(--nk-radius-md) 0 0;
+      }
+
+      &:last-child {
+        border-radius: 0 0 var(--nk-radius-md) var(--nk-radius-md);
+      }
+
+      &:not(:first-child) {
+        margin-left: 0;
+        margin-top: -1px;
+      }
+    }
+  }
+}
